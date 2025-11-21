@@ -1,0 +1,112 @@
+C:\Users\HP\source\bureau\Reconnaissance\BLL\obj\Debug\BLL.csproj.AssemblyReference.cache
+C:\Users\HP\source\bureau\Reconnaissance\BLL\obj\Debug\BLL.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\FaceDB.mdf
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\FaceDB_log.ldf
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\BLL.dll.config
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\BLL.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\BLL.pdb
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\DAL.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\DTO.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\Emgu.CV.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\Emgu.CV.GPU.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\Emgu.CV.ML.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\Emgu.Util.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Buffers.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Collections.Immutable.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Drawing.Common.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Formats.Nrbf.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.IO.Pipelines.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Memory.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Reflection.Metadata.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Resources.Extensions.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Text.Json.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.ValueTuple.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\DAL.pdb
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\DAL.dll.config
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\DTO.pdb
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\DTO.dll.config
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\Emgu.CV.xml
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\Emgu.Util.xml
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Buffers.xml
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Collections.Immutable.xml
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Drawing.Common.pdb
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Drawing.Common.xml
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Formats.Nrbf.xml
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.IO.Pipelines.xml
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Memory.xml
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Reflection.Metadata.xml
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Resources.Extensions.xml
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Text.Json.xml
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\HP\source\bureau\Reconnaissance\BLL\bin\Debug\System.ValueTuple.xml
+C:\Users\HP\source\bureau\Reconnaissance\BLL\obj\Debug\BLL.csproj.Up2Date
+C:\Users\HP\source\bureau\Reconnaissance\BLL\obj\Debug\BLL.dll
+C:\Users\HP\source\bureau\Reconnaissance\BLL\obj\Debug\BLL.pdb
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\FaceDB.mdf
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\FaceDB_log.ldf
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\BLL.dll.config
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\BLL.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\BLL.pdb
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\DAL.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\DTO.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\Emgu.CV.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\Emgu.CV.GPU.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\Emgu.CV.ML.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\Emgu.CV.UI.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\Emgu.Util.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Buffers.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Collections.Immutable.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Drawing.Common.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Formats.Nrbf.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.IO.Pipelines.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Memory.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Reflection.Metadata.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Resources.Extensions.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Text.Json.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.ValueTuple.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\DAL.pdb
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\DAL.dll.config
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\DTO.pdb
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\DTO.dll.config
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\Emgu.CV.xml
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\Emgu.CV.UI.xml
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\Emgu.Util.xml
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Buffers.xml
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Collections.Immutable.xml
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Drawing.Common.pdb
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Drawing.Common.xml
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Formats.Nrbf.xml
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.IO.Pipelines.xml
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Memory.xml
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Reflection.Metadata.xml
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Resources.Extensions.xml
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Text.Json.xml
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\bin\Debug\System.ValueTuple.xml
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\obj\Debug\BLL.csproj.AssemblyReference.cache
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\obj\Debug\BLL.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\obj\Debug\BLL.csproj.Up2Date
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\obj\Debug\BLL.dll
+C:\Users\HP\source\bureau\Reconnaissance - Copie\BLL\obj\Debug\BLL.pdb
