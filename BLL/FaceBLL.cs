@@ -6,7 +6,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Emgu.CV;
 using System.IO;
-using Emgu.CV.Structure;
+using Emgu.CV.Structure; 
 using DTO;
 using System.Drawing;
 
